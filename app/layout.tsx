@@ -35,10 +35,10 @@ const barlowCondensed = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Auto Detailing Pro - Professional Car Detailing Services",
-  description: "Premium car detailing services including ceramic coating, paint protection, interior cleaning, and full-service auto detailing. Professional results guaranteed.",
-  keywords: "car detailing, auto detailing, ceramic coating, paint protection, interior cleaning, car wash, professional detailing",
-  authors: [{ name: "Auto Detailing Pro" }],
+  title: "Galan's Auto Spa - Auto Detailing Service Palmdale/Lancaster",
+  description: "Professional auto detailing service in Palmdale/Lancaster. Interior & exterior wash, wax & paint correction, shampoo seats & carpet. Call 323-963-2238 or DM for availability!",
+  keywords: "auto detailing, Palmdale Lancaster, interior exterior wash, wax paint correction, carpet shampoo, Galans Auto Spa",
+  authors: [{ name: "Galan's Auto Spa" }],
   viewport: "width=device-width, initial-scale=1",
 };
 
